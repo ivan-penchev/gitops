@@ -11,4 +11,4 @@ talos_version = "v1.14.7"
 talos_config_contract = "v1.13"
 
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-kubernetes_version = "1.36.7"
+kubernetes_version = "1.37.3"
