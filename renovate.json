@@ -10,6 +10,7 @@
     "renovate"
   ],
   "commitMessagePrefix": "chore(deps):",
+  "gitAuthor": "Ivan Penchev <30929349+ivan-penchev@users.noreply.github.com>",
   "prConcurrentLimit": 55,
   "prHourlyLimit": 0,
   "separateMinorPatch": false,
