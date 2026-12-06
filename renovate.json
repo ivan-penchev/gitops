@@ -92,6 +92,13 @@
       "groupName": "monitoring charts"
     },
     {
+      "description": "kube-prometheus-stack releases minors/patches almost daily. Only open PRs for major versions; placed after the monitoring group so it overrides it.",
+      "matchManagers": ["flux"],
+      "matchPackageNames": ["/kube-prometheus-stack$/"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "enabled": false
+    },
+    {
       "description": "Flux Operator chart and Flux version in one PR. flux-upgrade-test.yml tests the pair on kind; the live test skips this branch. Never automerged, because these files are the cluster root.",
       "matchFileNames": ["kubernetes/clusters/homelab/flux-system/**"],
       "groupName": "flux",
