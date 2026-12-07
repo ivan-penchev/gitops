@@ -60,6 +60,16 @@
   },
   "packageRules": [
     {
+      "description": "LinuxServer tags look like 6.3.0.10514-ls312. Without this, Renovate reads '-ls312' as a compatibility suffix and never proposes a newer app version, because each release has a different -ls number. Parse -lsNNN as the revision instead.",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": [
+        "/^lscr\\.io/linuxserver//",
+        "/^ghcr\\.io/linuxserver//",
+        "/^(docker\\.io/)?linuxserver//"
+      ],
+      "versioning": "regex:^v?(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)(\\.(?<build>\\d+))?-ls(?<revision>\\d+)$"
+    },
+    {
       "description": "Terraform providers and modules for terraform/shared, in one PR. The Terraform plan workflow shows what the bump changes. Never automerged, since nothing applies Terraform from CI.",
       "matchManagers": ["terraform"],
       "matchFileNames": ["terraform/shared/**"],
