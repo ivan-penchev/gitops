@@ -61,7 +61,7 @@ spec:
               mountPath: /config
       containers:
         - name: radarr
-          image: lscr.io/linuxserver/radarr:6.4.4.10685-ls327
+          image: lscr.io/linuxserver/radarr:7.0.3.10918-ls330
           ports:
             - name: http
               containerPort: 7878
