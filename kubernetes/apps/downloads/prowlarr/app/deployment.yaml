@@ -51,6 +51,10 @@ spec:
               value: Europe/Copenhagen
             - name: UMASK
               value: "022"
+            - name: PROWLARR__AUTH__METHOD
+              value: "None"
+            - name: PROWLARR__AUTH__REQUIRED
+              value: "DisabledForLocalAddresses"
           volumeMounts:
             - name: config
               mountPath: /config
