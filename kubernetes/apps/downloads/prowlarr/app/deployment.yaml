@@ -52,7 +52,7 @@ spec:
             - name: UMASK
               value: "022"
             - name: PROWLARR__AUTH__METHOD
-              value: "None"
+              value: "External"
             - name: PROWLARR__AUTH__REQUIRED
               value: "Disabled"
           volumeMounts:
